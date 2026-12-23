@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "prisma7 generate && next build",
     "start": "next start",
-    "lint": "eslint",
-    "postinstall": "prisma7 generate"
+    "lint": "eslint"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
